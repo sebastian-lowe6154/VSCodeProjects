@@ -1,3 +1,7 @@
+# Pilot proof-of-concept script for extracting structured data from 1 FT article.
+# Superseded by the 10-article scalable version in 'multi_article_extractor.py'.
+# Keeping this for reference and testing.
+
 import os
 from openai import OpenAI
 from dotenv import load_dotenv
